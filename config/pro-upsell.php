@@ -24,11 +24,11 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Frequently bought together', 'desc' => 'A product-page block of the items most often purchased in the same order, mined from completed and processing orders (bounded scan, 12h cache).'],
-            'pl' => ['title' => 'Często kupowane razem', 'desc' => 'Blok na karcie produktu z produktami najczęściej kupowanymi w tym samym zamówieniu, liczony z zamówień zrealizowanych i w realizacji (skan ograniczony, cache 12h).'],
+            'pl' => ['title' => 'Często kupowane razem', 'desc' => 'Blok na karcie produktu z produktami najczęściej kupowanymi w tym samym zamówieniu, liczony z zamówień zrealizowanych i w realizacji (skan ograniczony, pamięć podręczna 12 h).'],
         ],
         [
             'en' => ['title' => 'Bundle discount', 'desc' => 'An optional "buy the whole set, save X%": once the set is in the cart the discount applies as a negative cart fee, and it drops off as soon as any product from the set leaves the cart.'],
-            'pl' => ['title' => 'Rabat na cały zestaw', 'desc' => 'Opcjonalne „kup cały zestaw, oszczędź X%”: po dodaniu zestawu rabat wchodzi jako ujemna opłata koszyka i znika, gdy klient usunie z koszyka którykolwiek produkt z zestawu.'],
+            'pl' => ['title' => 'Rabat na cały zestaw', 'desc' => 'Opcjonalne "kup cały zestaw, oszczędź X%": po dodaniu zestawu rabat wchodzi jako ujemna opłata koszyka i znika, gdy klient usunie z koszyka którykolwiek produkt z zestawu.'],
         ],
         [
             'en' => ['title' => 'Manual curation', 'desc' => 'Hand-pick the recommendations for a specific product instead of leaving it to the automatic picks. The selection is stored in product meta and leads the automatic results.'],
@@ -36,7 +36,7 @@ return [
         ],
         [
             'en' => ['title' => 'Category rules', 'desc' => '"When a product is in category A, recommend from category B". Rules are set globally and lead the product-page block.'],
-            'pl' => ['title' => 'Reguły kategorii', 'desc' => '„Gdy produkt jest w kategorii A, polecaj z kategorii B”. Reguły ustawiasz globalnie i prowadzą blok na karcie produktu.'],
+            'pl' => ['title' => 'Reguły kategorii', 'desc' => '"Gdy produkt jest w kategorii A, polecaj z kategorii B". Reguły ustawiasz globalnie, a ich propozycje idą na początek bloku na karcie produktu.'],
         ],
         [
             'en' => ['title' => 'A/B testing', 'desc' => 'Each visitor gets a sticky variant (cookie): A keeps the default strategy, B swaps in another one, and the dashboard reports both side by side.'],
