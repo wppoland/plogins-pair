@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Recommendations from real demand instead of categories alone, plus control over what shows where, and the numbers to tell whether it works.',
-        'pl' => 'Rekomendacje z realnego popytu zamiast wyłącznie kategorii, plus kontrola nad tym, co i gdzie się pokazuje, i pomiar, czy to działa.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Frequently bought together', 'desc' => 'A product-page block of the items most often purchased in the same order, mined from completed and processing orders (bounded scan, 12h cache).'],
