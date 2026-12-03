@@ -1,6 +1,6 @@
 === Pair - Product Recommendations for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product recommendations, related products, recently viewed, cross-sell
+Tags: related products, woocommerce related products, cross-sell, product recommendations, recently viewed
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
