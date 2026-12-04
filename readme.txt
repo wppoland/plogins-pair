@@ -4,7 +4,7 @@ Tags: related products, woocommerce related products, cross-sell, product recomm
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,9 +145,15 @@ Plogins Pair is fully translatable and ships the `plogins-pair.pot` template. Tr
 
 Pair stores its settings in your WordPress database and sets a cookie with the IDs of up to 20 recently viewed products in the visitor's browser for 30 days; it sends no data off-site.
 
+The cookie is `pair_recently_viewed`, a functional cookie that only feeds the "Recently viewed" block. It holds product IDs and no personal data, it is set on every product page, and the plugin does not ask for consent before setting it. If your site needs consent for functional cookies, handle that with your consent tool.
+
 Full details: [plogins.com/plogins-pair/privacy/](https://plogins.com/plogins-pair/privacy/)
 
 == Changelog ==
+
+= 1.2.8 =
+* Docs: the readme now names the recently viewed cookie as a functional cookie, with its 30 day lifetime, and says it is set without a consent check.
+
 
 = 1.2.7 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
