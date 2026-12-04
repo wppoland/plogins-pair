@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Plogins Pair - Product Recommendations for WooCommerce "
 "0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-pair\n"
-"POT-Creation-Date: 2026-10-23T11:54:01+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:27+00:00\n"
 "PO-Revision-Date: 2026-07-01T15:11:05+00:00\n"
 "Last-Translator: wppoland.com <hello@wppoland.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -279,6 +279,12 @@ msgstr "Coloque un bloque de recomendación en cualquier lugar:"
 #: templates/settings.php:152
 msgid "Place a recently viewed block anywhere:"
 msgstr "Coloque un bloque visto recientemente en cualquier lugar:"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:191
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"

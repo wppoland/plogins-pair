@@ -141,6 +141,12 @@ This plugin does not connect to any external services. Recommendations are compu
 
 Plogins Pair is fully translatable and ships the `plogins-pair.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Pair stores its settings in your WordPress database and sets a cookie with the IDs of up to 20 recently viewed products in the visitor's browser for 30 days; it sends no data off-site.
+
+Full details: [plogins.com/plogins-pair/privacy/](https://plogins.com/plogins-pair/privacy/)
+
 == Changelog ==
 
 = 1.2.7 =
