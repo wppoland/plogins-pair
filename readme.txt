@@ -4,7 +4,7 @@ Tags: related products, woocommerce related products, cross-sell, product recomm
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.8
+Stable tag: 1.2.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -151,6 +151,9 @@ Full details: [plogins.com/plogins-pair/privacy/](https://plogins.com/plogins-pa
 
 == Changelog ==
 
+= 1.2.9 =
+* Security (low): a page with the Recently viewed block could be stored by a page cache with one visitor's viewed products and shown to every later visitor of that page.
+
 = 1.2.8 =
 * Docs: the readme now names the recently viewed cookie as a functional cookie, with its 30 day lifetime, and says it is set without a consent check.
 
@@ -237,3 +240,8 @@ Full details: [plogins.com/plogins-pair/privacy/](https://plogins.com/plogins-pa
 
 = 0.1.0 =
 * Initial release: automatic product-page, cart and recently-viewed blocks; five selectable strategies with a recent-products fallback; configurable count, columns, headings and in-stock filter; [pair_recommendations] and [pair_recently_viewed] shortcodes; sectioned settings screen with inline help.
+
+== Upgrade Notice ==
+
+= 1.2.9 =
+Security release. Default installs were not exposed: only sites with a page cache that placed the Recently viewed shortcode or widget on other pages. Nothing beyond updating is needed.

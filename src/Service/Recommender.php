@@ -75,6 +75,9 @@ final class Recommender
             return [];
         }
 
+        // The list comes from this visitor's cookie: a shared page cache must not store it.
+        defined('DONOTCACHEPAGE') || define('DONOTCACHEPAGE', true);
+
         $ids = array_slice($ids, 0, $limit);
 
         $products = wc_get_products([
