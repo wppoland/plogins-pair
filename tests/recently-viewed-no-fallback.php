@@ -29,6 +29,12 @@ if ($pair_cards !== 1) {
     $pair_fail = 1;
 }
 
+// A list read from the visitor's cookie must keep the page out of shared page caches.
+if (! defined('DONOTCACHEPAGE') || ! DONOTCACHEPAGE) {
+    fwrite(STDERR, "FAIL: personal Recently viewed list left the page cacheable\n");
+    $pair_fail = 1;
+}
+
 // Nothing viewed: no block at all.
 unset($_COOKIE[Pair\Service\Tracker::COOKIE]);
 if (trim($pair_service->shortcodeRecentlyViewed([])) !== '') {
