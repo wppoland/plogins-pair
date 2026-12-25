@@ -62,6 +62,8 @@ Every strategy falls back to recent products, so a block is never awkwardly empt
 * `[pair_recommendations strategy="related" count="4" columns="4"]` - a recommendation block. On a product page it uses that product; elsewhere it uses the cart. `strategy` is optional (related, tags, bestsellers, newest, recently).
 * `[pair_recently_viewed count="4" columns="4"]` - the shopper's recently viewed products.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Pair PRO ==
 
 Pair PRO is a separate paid plugin that extends Pair.
